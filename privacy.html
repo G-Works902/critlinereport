@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Critline Report プライバシーポリシー</title>
+<style>
+  :root { --text: #222; --muted: #666; --bg: #fff; --line: #ddd; }
+  @media (prefers-color-scheme: dark) { :root { --text: #e6e6e6; --muted: #aaa; --bg: #1b1d21; --line: #333; } }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.8 "Yu Gothic UI", "Hiragino Sans", sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 32px 16px 64px; }
+  h1 { font-size: 1.6rem; margin: 0 0 4px; }
+  h2 { font-size: 1.15rem; margin: 2em 0 0.4em; border-bottom: 1px solid var(--line); padding-bottom: 4px; }
+  p.meta { color: var(--muted); margin: 0 0 2em; }
+</style>
+</head>
+<body>
+<main>
+<h1>Critline Report プライバシーポリシー</h1>
+<p class="meta">G-Works　制定日 2026 年 11 月 29 日</p>
+
+<h2>1. 取り扱う情報</h2>
+<p>Critline Report（以下「本アプリ」）は、利用者が入力した次の情報を扱います。</p>
+<ul>
+  <li>作業者の名前・コード・1 日の所定時間・カレンダー</li>
+  <li>人・設備ごとの時間単価と割増率</li>
+  <li>日報（日付・人または設備・案件・作業・時間・進捗・完了の印・備考）</li>
+  <li>案件の受注金額・実行予算・費用（材料・外注・経費、仕入先）</li>
+  <li>月締めの記録（締めを外した理由を含みます）</li>
+</ul>
+<p>Critline Gantt・Critline Load・Critline Board と同じデータベースを使うため、それらで入力した案件・作業・設備・予定の情報も読み書きします。</p>
+
+<h2>2. 保存場所</h2>
+<p>これらの情報は、利用者のパソコン（既定はドキュメント フォルダの「Critline」）または利用者が指定した社内の共有フォルダにあるデータベース ファイルにだけ保存します。バックアップも同じフォルダの中に作ります。ウィンドウの位置や表示の設定は、利用者のパソコンの AppData フォルダ（Critline\CritlineReport.ini）に保存します。</p>
+<p>閲覧専用で開いたパソコンから日報を入れたときは、データベースと同じフォルダの「データベース名.reports」フォルダに、日報 1 件を 1 つのファイル（日付・人・案件・作業の名前、時間、進捗、備考）として置きます。編集中のパソコンの本アプリがこれを取り込み、取り込んだファイルは消します。取り込めなかった日報は、理由とともにデータベースに残します。</p>
+<p>AI 連携（3 章）で AI アシスタントに日報の追加・修正・削除や Critline Gantt への実績の書き戻しをさせたときは、書き込みの直前のバックアップを同じフォルダに作り、書き込みの記録（日時・使った機能・AI アシスタントの名前・日報や作業の番号と件数・バックアップのファイル名。人の名前や時間などの中身は含みません）を「データベース名.mcp-log」フォルダに保存します。AI アシスタントに書き出させた PDF・Excel・PNG・CSV は、ドキュメント フォルダの「Critline Report\書き出し」（利用者が指定したときはそのフォルダ）に保存します。</p>
+
+<h2>3. 外部への送信</h2>
+<p>本アプリはインターネットに接続せずに動作し、入力された情報を G-Works を含む外部に送信しません。利用状況の収集（テレメトリ）や広告も行いません。</p>
+<p>購入と試用期間の確認は Microsoft Store の仕組みで行われ、その際の情報の扱いは Microsoft のプライバシーに関する声明に従います。</p>
+<p>［ヘルプ］の「Critline シリーズのアプリ」「G-Works のサイト」を選んだときだけ、既定のブラウザーまたは Microsoft Store アプリで次のページを開きます。起動時に自動で開くことはありません。</p>
+<ul>
+  <li>姉妹アプリ（Critline Gantt・Critline Load・Critline Board）の Microsoft Store のページ（apps.microsoft.com）</li>
+  <li>G-Works のサイト（https://gworks-site.g-works-902.workers.dev/）</li>
+</ul>
+<p>Microsoft Store のページの URL には、本アプリから開いたことを示す目印（cid=critlinereportapp）が付きます。これは G-Works が Microsoft の集計でどこから見に来たかを知るためのもので、日報や原価の情報、お使いのパソコンの情報は含みません。本アプリからは何も送信しません。開いた先のページでの情報の扱いは、それぞれのサイト（Microsoft・G-Works のサイト）の定めに従います。</p>
+<p>「CSV の取り込み」で読む日報の CSV ファイルは、利用者のパソコンの中で読み取ってデータベースに保存するだけで、外部には送りません。</p>
+
+<h3>3b. AI 連携（MCP）</h3>
+<p>本アプリには、AI アシスタント（Claude Desktop など）から日報と原価を使うための補助プログラム（critline-report-mcp.exe）が含まれます。このプログラムは、利用者が自分で AI アシスタントに登録したときだけ、その AI アシスタントによって同じパソコンの中で起動されます。このプログラム自身はインターネットに接続せず、G-Works を含む外部に何も送信しません。</p>
+<p>このプログラムは、AI アシスタントが求めた情報（案件名・得意先・作業・受注金額・費目別の原価と粗利・人の名前と日ごとの時間・日報の行など）を、同じパソコンの中でその AI アシスタントに渡します。<b>人ごとの時間単価は、どの機能でも AI アシスタントに渡しません</b>（案件・費目ごとの合計の金額だけを渡します）。<b>AI アシスタントは、受け取った情報をその提供元（Claude の場合は Anthropic）のサーバーへ送ることがあり、その情報はその提供元の定めに従って扱われます。</b>G-Works はその情報を受け取りません。AI アシスタントに日報や原価を読ませるかどうかは、利用者（会社）の判断によります。日報の追加・修正・削除と Critline Gantt への実績の書き戻しは、利用者が登録の設定で許可（--allow-write）したときだけ行います。月締めと単価の変更は AI アシスタントからはできません。</p>
+
+<h2>4. 書き出したファイル</h2>
+<p>個人日報・案件別原価表・案件一覧（PDF）・月次工数集計（Excel）・CSV などに書き出したファイルの管理と、それを第三者に渡すかどうかは利用者の判断によります。個人日報と月次工数集計には時間単価と金額を出しません。案件別原価表・案件一覧・原価の CSV には案件ごとの金額が出ます。</p>
+
+<h2>5. お問い合わせ</h2>
+<p>G-Works　G.Works.902@gmail.com</p>
+
+<h2>6. 改定</h2>
+<p>本ポリシーを改定するときは、このページで告知します。</p>
+</main>
+</body>
+</html>
