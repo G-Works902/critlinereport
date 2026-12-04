@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Critline Report プライバシーポリシー</title>
+<title>Critline Report プライバシーポリシー / Privacy Policy</title>
 <style>
   :root { --text: #222; --muted: #666; --bg: #fff; --line: #ddd; }
   @media (prefers-color-scheme: dark) { :root { --text: #e6e6e6; --muted: #aaa; --bg: #1b1d21; --line: #333; } }
@@ -12,12 +12,15 @@
   h1 { font-size: 1.6rem; margin: 0 0 4px; }
   h2 { font-size: 1.15rem; margin: 2em 0 0.4em; border-bottom: 1px solid var(--line); padding-bottom: 4px; }
   p.meta { color: var(--muted); margin: 0 0 2em; }
+  p.lang { margin: 0 0 1em; }
+  section[lang="en"] { margin-top: 4em; border-top: 2px solid var(--line); padding-top: 1em; }
 </style>
 </head>
 <body>
 <main>
+<p class="lang"><a href="#en">English</a></p>
 <h1>Critline Report プライバシーポリシー</h1>
-<p class="meta">G-Works　制定日 2026 年 11 月 29 日</p>
+<p class="meta">G-Works　制定日 2026 年 11 月 29 日　改定日 2026 年 12 月 4 日</p>
 
 <h2>1. 取り扱う情報</h2>
 <p>Critline Report（以下「本アプリ」）は、利用者が入力した次の情報を扱います。</p>
@@ -31,9 +34,9 @@
 <p>Critline Gantt・Critline Load・Critline Board と同じデータベースを使うため、それらで入力した案件・作業・設備・予定の情報も読み書きします。</p>
 
 <h2>2. 保存場所</h2>
-<p>これらの情報は、利用者のパソコン（既定はドキュメント フォルダの「Critline」）または利用者が指定した社内の共有フォルダにあるデータベース ファイルにだけ保存します。バックアップも同じフォルダの中に作ります。ウィンドウの位置や表示の設定は、利用者のパソコンの AppData フォルダ（Critline\CritlineReport.ini）に保存します。</p>
+<p>これらの情報は、利用者のパソコン（既定はドキュメント フォルダの「Critline」）または利用者が指定した社内の共有フォルダにあるデータベース ファイルにだけ保存します。バックアップも同じフォルダの中に作ります。ウィンドウの位置や表示の設定（画面の言語を含みます）は、利用者のパソコンの AppData フォルダ（Critline\CritlineReport.ini）に保存します。金額の通貨（JPY・USD など）の設定はデータベースに保存します。</p>
 <p>閲覧専用で開いたパソコンから日報を入れたときは、データベースと同じフォルダの「データベース名.reports」フォルダに、日報 1 件を 1 つのファイル（日付・人・案件・作業の名前、時間、進捗、備考）として置きます。編集中のパソコンの本アプリがこれを取り込み、取り込んだファイルは消します。取り込めなかった日報は、理由とともにデータベースに残します。</p>
-<p>AI 連携（3 章）で AI アシスタントに日報の追加・修正・削除や Critline Gantt への実績の書き戻しをさせたときは、書き込みの直前のバックアップを同じフォルダに作り、書き込みの記録（日時・使った機能・AI アシスタントの名前・日報や作業の番号と件数・バックアップのファイル名。人の名前や時間などの中身は含みません）を「データベース名.mcp-log」フォルダに保存します。AI アシスタントに書き出させた PDF・Excel・PNG・CSV は、ドキュメント フォルダの「Critline Report\書き出し」（利用者が指定したときはそのフォルダ）に保存します。</p>
+<p>AI 連携（3 章）で AI アシスタントに日報の追加・修正・削除や Critline Gantt への実績の書き戻しをさせたときは、書き込みの直前のバックアップを同じフォルダに作り、書き込みの記録（日時・使った機能・AI アシスタントの名前・日報や作業の番号と件数・バックアップのファイル名。人の名前や時間などの中身は含みません）を「データベース名.mcp-log」フォルダに保存します。AI アシスタントに書き出させた PDF・Excel・PNG・CSV は、ドキュメント フォルダの「Critline Report\書き出し」（英語の画面では「Critline Report\Exports」。利用者が指定したときはそのフォルダ）に保存します。</p>
 
 <h2>3. 外部への送信</h2>
 <p>本アプリはインターネットに接続せずに動作し、入力された情報を G-Works を含む外部に送信しません。利用状況の収集（テレメトリ）や広告も行いません。</p>
@@ -58,6 +61,51 @@
 
 <h2>6. 改定</h2>
 <p>本ポリシーを改定するときは、このページで告知します。</p>
+
+<section lang="en" id="en">
+<h1>Critline Report Privacy Policy</h1>
+<p class="meta">G-Works &nbsp; Established November 29, 2026 &nbsp; Revised December 4, 2026</p>
+
+<h2>1. Information the app handles</h2>
+<p>Critline Report (the "app") handles the following information entered by the user.</p>
+<ul>
+  <li>Workers' names, codes, standard hours per day and calendars</li>
+  <li>Hourly rates of people and equipment, and the premium rates</li>
+  <li>Daily reports (date, person or equipment, project, task, hours, progress, completion mark, note)</li>
+  <li>Contract amounts, budgets and costs of projects (material, subcontract, expenses, suppliers)</li>
+  <li>Month closing records (including the reason for reopening a month)</li>
+</ul>
+<p>The app uses the same database as Critline Gantt, Critline Load and Critline Board, so it also reads and writes the projects, tasks, equipment and schedules entered in those apps.</p>
+
+<h2>2. Where it is stored</h2>
+<p>This information is stored only in a database file on the user's PC (by default the "Critline" folder in Documents) or in a shared folder on the company network chosen by the user. Backups are made in the same folder. The window position and display settings (including the language of the screens) are stored in the AppData folder of the user's PC (Critline\CritlineReport.ini). The currency of amounts (JPY, USD and so on) is stored in the database.</p>
+<p>When a daily report is entered on a PC that opened the database read-only, it is placed as one file per report (the names of the date, person, project and task, the hours, progress and note) in the "&lt;database name&gt;.reports" folder next to the database. The app on the PC that edits takes these files in and deletes them. Reports that could not be taken in are kept in the database with the reason.</p>
+<p>When the user lets an AI assistant add, change or delete daily reports or write actual dates back to Critline Gantt through the AI connection (section 3b), a backup is made in the same folder just before each write, and a record of the write (date and time, the function used, the name of the AI assistant, the numbers and count of the reports or tasks, and the backup file name; not the contents such as people's names or hours) is saved in the "&lt;database name&gt;.mcp-log" folder. PDF, Excel, PNG and CSV files that an AI assistant asks for are saved in "Critline Report\Exports" in Documents (or the folder the user specified).</p>
+
+<h2>3. Sending information outside</h2>
+<p>The app works without an internet connection and does not send the information entered to anyone outside, including G-Works. It collects no usage data (telemetry) and shows no ads.</p>
+<p>Purchases and the trial period are handled by Microsoft Store; that information is handled under Microsoft's privacy statement.</p>
+<p>Only when the user chooses "Critline series apps" or "G-Works website" in the Help menu, the app opens the following pages in the default browser or the Microsoft Store app. Nothing is opened automatically at startup.</p>
+<ul>
+  <li>The Microsoft Store pages of the sister apps (Critline Gantt, Critline Load, Critline Board) (apps.microsoft.com)</li>
+  <li>The G-Works website (https://gworks-site.g-works-902.workers.dev/)</li>
+</ul>
+<p>The URL of a Microsoft Store page carries a mark showing that it was opened from this app (cid=critlinereportapp). G-Works uses it only to see in Microsoft's statistics where visits came from; it contains no report or cost information and no information about your PC. The app itself sends nothing. Information on the pages opened is handled under the rules of each site (Microsoft, the G-Works website).</p>
+<p>CSV files of daily reports read with "Import CSV" are only read on the user's PC and saved in the database; they are not sent outside.</p>
+
+<h3>3b. AI connection (MCP)</h3>
+<p>The app includes a helper program (critline-report-mcp.exe) that lets AI assistants (Claude Desktop and others) use the daily reports and costs. It is started on the same PC by an AI assistant only when the user has registered it in that assistant. The program itself does not connect to the internet and sends nothing to anyone outside, including G-Works.</p>
+<p>The program passes the information the AI assistant asks for (project names, clients, tasks, contract amounts, costs and gross profit by cost type, people's names and their hours per day, report rows and so on) to that AI assistant on the same PC. <b>Hourly rates of individual people are never passed to the AI assistant by any function</b> (only totals per project or cost type). <b>The AI assistant may send the information it receives to the servers of its provider (Anthropic for Claude), where it is handled under that provider's terms.</b> G-Works does not receive it. Whether to let an AI assistant read the reports and costs is the decision of the user (the company). Adding, changing and deleting reports and writing actuals back to Critline Gantt happen only when the user allows writing in the registration (--allow-write). Month closing and rate changes cannot be done from an AI assistant.</p>
+
+<h2>4. Exported files</h2>
+<p>The user manages files exported as personal daily reports, project cost sheets, project lists (PDF), monthly hours (Excel), CSV and so on, and decides whether to give them to others. Personal daily reports and the monthly hours contain no hourly rates or amounts. Project cost sheets, project lists and the cost CSV contain the amounts of each project.</p>
+
+<h2>5. Contact</h2>
+<p>G-Works &nbsp; G.Works.902@gmail.com</p>
+
+<h2>6. Changes</h2>
+<p>Changes to this policy are announced on this page.</p>
+</section>
 </main>
 </body>
 </html>
